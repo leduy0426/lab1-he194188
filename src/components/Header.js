@@ -24,6 +24,7 @@ const Header = () => {
             <Nav.Link href="#products" className="fw-semibold">Products</Nav.Link>
             <Nav.Link href="#men" className="fw-semibold">Men</Nav.Link>
             <Nav.Link href="#women" className="fw-semibold">Women</Nav.Link>
+            <Nav.Link href="#contact" className="fw-semibold">Contact</Nav.Link>
           </Nav>
         </Navbar.Collapse>
       </Container>
