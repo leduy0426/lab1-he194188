@@ -27,7 +27,6 @@ const Header = () => {
             <Nav.Link href="#contact" className="fw-semibold">Contact</Nav.Link>
           </Nav>
 
-          {/* Message title SUMMER SALE UP TO 50% bên phải Navbar */}
           <div className="d-flex align-items-center ms-auto">
             <Badge bg="danger" className="px-3 py-2 fs-6 shadow-sm pulse-badge fw-bold">
               🔥 SUMMER SALE UP TO 50%
