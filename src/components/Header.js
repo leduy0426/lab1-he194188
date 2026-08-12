@@ -24,14 +24,7 @@ const Header = () => {
             <Nav.Link href="#products" className="fw-semibold">Products</Nav.Link>
             <Nav.Link href="#men" className="fw-semibold">Men</Nav.Link>
             <Nav.Link href="#women" className="fw-semibold">Women</Nav.Link>
-            <Nav.Link href="#contact" className="fw-semibold">Contact</Nav.Link>
           </Nav>
-
-          <div className="d-flex align-items-center ms-auto">
-            <Badge bg="danger" className="px-3 py-2 fs-6 shadow-sm pulse-badge fw-bold">
-              🔥 SUMMER SALE UP TO 50%
-            </Badge>
-          </div>
         </Navbar.Collapse>
       </Container>
     </Navbar>
