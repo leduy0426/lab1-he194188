@@ -5,7 +5,6 @@ const Header = () => {
   return (
     <Navbar bg="dark" variant="dark" expand="lg" className="shadow-sm mb-0">
       <Container>
-        {/* Logo bên trái Navbar - Lấy trực tiếp từ file Images */}
         <Navbar.Brand href="#home" className="d-flex align-items-center fw-bold fs-4">
           <img
             src="/Images/logo.jpg"
